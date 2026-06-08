@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شغب · SHAGHAB — قهوة مختصة · تبوك</title>
+<meta name="description" content="كافيه شغب (SHAGHAB) في تبوك — قهوة مختصة بمعايير عالية وأجواء راقية هادئة. إسبرسو، V60 إثيوبي، فلات وايت وتشيز كيك مدريد. دلالك اليومي في حي المصيف، تبوك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/thin/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{
+  --ink:#2b2922; --black:#1d1b15; --ink-soft:#736d5d;
+  --sage:#7d8b68; --sage-d:#5b6849; --sage-l:#9aa886; --sage-soft:#e2e6d5;
+  --wood:#9a6f43; --gold:#b39357; --trav:#d9cdb4;
+  --cream:#f3eee2; --cream-2:#ebe1cf; --paper:#faf6ec;
+  --line:rgba(43,41,34,.14); --line-2:rgba(43,41,34,.07);
+  --soft:0 30px 70px -34px rgba(43,41,34,.42); --soft-sm:0 18px 44px -26px rgba(43,41,34,.38);
+  --e1:cubic-bezier(.22,.61,.36,1); --e2:cubic-bezier(.32,.72,0,1);
+  --fd:'Cormorant Garamond',serif; --fa-d:'El Messiri',serif; --fa:'Tajawal',sans-serif; --fs:'Jost',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fa);background:var(--cream);color:var(--ink);line-height:1.9;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{text-decoration:none;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.en{font-family:var(--fs);direction:ltr;letter-spacing:.05em}.disp{font-family:var(--fd);direction:ltr}
+body::after{content:"";position:fixed;inset:0;z-index:120;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.rv{opacity:0;transform:translateY(40px);filter:blur(7px);transition:opacity 1s var(--e1),transform 1s var(--e1),filter 1s var(--e1)}
+.rv.in{opacity:1;transform:none;filter:blur(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--fs);text-transform:uppercase;letter-spacing:.3em;font-size:.66rem;color:var(--sage-d);background:rgba(125,139,104,.12);border:1px solid rgba(125,139,104,.3);padding:7px 16px;border-radius:999px;font-weight:500}
+.eyebrow.light{color:var(--sage-l);background:rgba(154,168,134,.16);border-color:rgba(154,168,134,.4)}
+
+.btn{display:inline-flex;align-items:center;gap:15px;padding:12px 26px 12px 12px;border-radius:999px;font-family:var(--fa);font-weight:700;font-size:.98rem;cursor:pointer;transition:transform .5s var(--e2),background .5s var(--e2),color .5s var(--e2),box-shadow .5s var(--e2);border:1px solid transparent;line-height:1}
+.btn .ic{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.15rem;transition:transform .5s var(--e2),background .5s var(--e2)}
+.btn:active{transform:scale(.975)}
+.btn-sage{background:var(--sage-d);color:#fff;box-shadow:0 18px 40px -18px rgba(91,104,73,.6)}
+.btn-sage .ic{background:rgba(255,255,255,.2)}.btn-sage:hover{background:#4b5840;transform:translateY(-3px)}.btn-sage:hover .ic{transform:translate(-3px,-1px) scale(1.06)}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark .ic{background:rgba(255,255,255,.14)}.btn-dark:hover{transform:translateY(-3px);box-shadow:var(--soft-sm)}.btn-dark:hover .ic{transform:translate(-3px,-1px) scale(1.06)}
+.btn-ghost{border-color:var(--line);color:var(--ink);padding-inline-start:26px}.btn-ghost .ic{background:rgba(43,41,34,.06)}.btn-ghost:hover{border-color:var(--sage-d);color:var(--sage-d)}
+.btn-ghost.on-dark{border-color:rgba(255,255,255,.34);color:#fff}.btn-ghost.on-dark .ic{background:rgba(255,255,255,.12)}.btn-ghost.on-dark:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+
+.frame{background:var(--paper);padding:9px;border-radius:28px;border:1px solid var(--line);box-shadow:var(--soft)}
+.frame>img,.frame>iframe{border-radius:20px;width:100%;height:100%;object-fit:cover;display:block;border:0}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;padding:22px 16px;transition:padding .5s var(--e2)}
+.nav-pill{width:100%;max-width:1180px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(243,238,226,.74);backdrop-filter:blur(20px) saturate(1.3);border:1px solid rgba(43,41,34,.1);border-radius:999px;padding:11px 11px 11px 26px;box-shadow:0 16px 40px -26px rgba(43,41,34,.5)}
+nav.scrolled{padding:12px 16px}nav.scrolled .nav-pill{background:rgba(250,246,236,.9)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;border-radius:50%;background:var(--sage-d);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:var(--fa-d);font-weight:700;font-size:1.1rem;flex:none}
+.brand .bt{display:flex;flex-direction:column;line-height:1.05}
+.brand .bt b{font-family:var(--fd);letter-spacing:.16em;font-size:1.18rem;direction:ltr;font-weight:600}
+.brand .bt small{font-size:.74rem;color:var(--ink-soft);font-weight:400}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:.95rem;font-weight:400;color:var(--ink);opacity:.82;position:relative;transition:opacity .3s}
+.nav-links a::after{content:"";position:absolute;bottom:-5px;right:0;width:0;height:1px;background:var(--sage-d);transition:width .4s var(--e2)}
+.nav-links a:hover{opacity:1}.nav-links a:hover::after{width:100%}
+.nav-cta{display:inline-flex;align-items:center;gap:9px;background:var(--sage-d);color:#fff;padding:11px 22px;border-radius:999px;font-weight:700;font-size:.92rem;transition:transform .5s var(--e2),background .5s var(--e2)}
+.nav-cta:hover{background:var(--ink);transform:translateY(-2px)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;background:var(--sage-d);border:none;cursor:pointer;position:relative}
+.burger span{position:absolute;left:14px;width:18px;height:1.6px;background:#fff;transition:transform .45s var(--e2),opacity .3s}
+.burger span:nth-child(1){top:19px}.burger span:nth-child(2){top:25px}
+.burger.open span:nth-child(1){transform:translateY(3px) rotate(45deg)}.burger.open span:nth-child(2){transform:translateY(-3px) rotate(-45deg)}
+#mnav{position:fixed;inset:0;z-index:99;background:rgba(29,27,21,.97);backdrop-filter:blur(24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;opacity:0;visibility:hidden;transition:opacity .5s var(--e2),visibility .5s}
+#mnav.open{opacity:1;visibility:visible}
+#mnav .mlogo{font-family:var(--fd);letter-spacing:.16em;color:var(--sage-l);font-size:1.7rem;direction:ltr;margin-bottom:22px;opacity:0;transform:translateY(20px);transition:.6s var(--e2)}
+#mnav a:not(.cta-m){color:#f3eee2;font-size:1.6rem;font-family:var(--fa-d);font-weight:500;padding:11px;opacity:0;transform:translateY(24px);transition:.6s var(--e2)}
+#mnav .cta-m{margin-top:22px;background:var(--sage-d);color:#fff;padding:14px 32px;border-radius:999px;font-family:var(--fa);font-weight:700;font-size:1.05rem;display:inline-flex;align-items:center;gap:10px;opacity:0;transform:translateY(24px);transition:.6s var(--e2)}
+#mnav.open .mlogo,#mnav.open a,#mnav.open .cta-m{opacity:1;transform:none}
+#mnav.open .mlogo{transition-delay:.1s}#mnav.open a:nth-of-type(1){transition-delay:.16s}#mnav.open a:nth-of-type(2){transition-delay:.22s}#mnav.open a:nth-of-type(3){transition-delay:.28s}#mnav.open a:nth-of-type(4){transition-delay:.34s}#mnav.open a:nth-of-type(5){transition-delay:.4s}#mnav.open .cta-m{transition-delay:.46s}
+
+.hero{position:relative;min-height:100dvh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/hero.jpg) center/cover;transform:scale(1.06)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(25,23,17,.84) 0%,rgba(25,23,17,.52) 46%,rgba(50,58,38,.34) 100%)}
+.hero-in{position:relative;z-index:3;color:#f5f0e3;max-width:760px;padding-top:120px;padding-bottom:64px}
+.hero h1{font-family:var(--fa-d);font-weight:700;font-size:clamp(3rem,10vw,6.4rem);line-height:1.04;margin:18px 0 6px}
+.hero .lock{display:flex;align-items:center;gap:18px;margin-bottom:24px}
+.hero .lock .disp{font-size:clamp(1.4rem,3.8vw,2.3rem);letter-spacing:.22em;color:var(--sage-l);font-weight:600}
+.hero .lock .rule{height:1px;flex:1;max-width:120px;background:linear-gradient(90deg,var(--sage-l),transparent)}
+.hero p{font-size:clamp(1.06rem,2.3vw,1.3rem);font-weight:300;max-width:560px;opacity:.95;margin-bottom:38px;line-height:1.75}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero-meta{position:absolute;left:0;right:0;bottom:0;z-index:3;border-top:1px solid rgba(245,240,227,.16);background:linear-gradient(0deg,rgba(25,23,17,.5),transparent)}
+.hero-meta .wrap{display:flex;flex-wrap:wrap;gap:8px 40px;padding-top:18px;padding-bottom:18px}
+.hero-meta div{display:flex;align-items:center;gap:10px;color:#f5f0e3;font-size:.9rem;font-weight:300;opacity:.92}
+.hero-meta i{color:var(--sage-l);font-size:1.1rem}
+.scroll-c{position:absolute;bottom:88px;right:28px;z-index:3;color:#f5f0e3;display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--fs);font-size:.62rem;letter-spacing:.3em;opacity:.75;writing-mode:vertical-rl}
+.scroll-c i{font-size:1.2rem;animation:bob 1.9s ease-in-out infinite;writing-mode:horizontal-tb}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+.ticker{background:var(--sage-d);color:#f3eee2;overflow:hidden;white-space:nowrap;padding:14px 0}
+.tk{display:inline-flex;animation:tk 26s linear infinite}
+.tk span{font-family:var(--fd);font-style:italic;font-size:1.05rem;display:inline-flex;align-items:center;gap:34px;padding-inline-start:34px;opacity:.92}
+.tk span::after{content:"✦";color:var(--sage-l);font-style:normal}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.sec{padding:128px 0}
+.sec-head{max-width:720px;margin-bottom:62px}.sec-head.center{margin-inline:auto;text-align:center}
+h2.title{font-family:var(--fa-d);font-weight:700;font-size:clamp(2.3rem,5.5vw,3.7rem);line-height:1.18;margin:20px 0 0}
+.title .accent{font-family:var(--fd);font-style:italic;color:var(--sage-d);direction:ltr}
+.lead{font-size:1.12rem;color:var(--ink-soft);font-weight:300;margin-top:18px}
+
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:74px;align-items:center}
+.about-txt p{color:var(--ink);font-weight:300;font-size:1.07rem;margin-bottom:20px}
+.about-txt .pull{font-family:var(--fd);font-style:italic;font-size:1.32rem;color:var(--ink);direction:ltr;line-height:1.5;margin:26px 0;padding-inline-start:22px;border-inline-start:3px solid var(--sage)}
+.about-media{position:relative}.about-media .frame{height:580px}
+.badge{position:absolute;bottom:-26px;right:-22px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px 26px;box-shadow:var(--soft-sm);text-align:center}
+.badge b{font-family:var(--fd);font-weight:600;font-size:2.1rem;color:var(--sage-d);display:block;line-height:1}.badge span{font-size:.78rem;color:var(--ink-soft)}
+.about-media .tagchip{position:absolute;top:22px;left:22px;background:rgba(29,27,21,.6);backdrop-filter:blur(8px);color:#fff;font-family:var(--fa-d);font-size:.95rem;padding:6px 16px;border-radius:999px}
+
+.sig{background:var(--ink);color:#f3eee2}
+.sig .lead{color:rgba(243,238,226,.7)}
+.sig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:10px}
+.sig-card{background:rgba(243,238,226,.05);border:1px solid rgba(243,238,226,.1);border-radius:26px;overflow:hidden;transition:transform .6s var(--e2),border-color .6s var(--e2)}
+.sig-card:hover{transform:translateY(-8px);border-color:var(--sage-l)}
+.sig-card .ph{height:250px;overflow:hidden}
+.sig-card .ph .gi{width:100%;height:100%;background-size:cover;background-position:center;transition:transform .9s var(--e2)}
+.sig-card:hover .ph .gi{transform:scale(1.07)}
+.sig-card .bd{padding:26px 28px}
+.sig-card .star{font-family:var(--fs);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-l);margin-bottom:10px}
+.sig-card h3{font-family:var(--fa-d);font-weight:700;font-size:1.4rem;margin-bottom:4px}
+.sig-card .ename{font-family:var(--fd);font-style:italic;color:var(--sage-l);font-size:.95rem;margin-bottom:12px;direction:ltr}
+.sig-card p{font-size:.95rem;opacity:.72;font-weight:300}
+
+.menu{background:var(--cream-2)}
+.msel{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:1000px;margin:0 auto}
+.mcol{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:14px}
+.mcol-core{border:1px solid var(--line-2);border-radius:16px;padding:30px 28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.6);height:100%}
+.mcol h3{font-family:var(--fa-d);font-weight:700;font-size:1.36rem;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.mcol h3 i{color:var(--sage-d)}
+.mcol .ename{font-family:var(--fs);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-d);margin-bottom:18px}
+.mcol ul{list-style:none}
+.mcol li{display:flex;align-items:center;gap:11px;padding:10px 0;font-size:1rem;font-weight:400;border-top:1px dashed var(--line-2)}
+.mcol li:first-child{border-top:none}
+.mcol li i{color:var(--sage);font-size:.7rem}
+.mcol li .e{font-family:var(--fs);font-size:.76rem;color:var(--ink-soft);direction:ltr;margin-inline-start:auto}
+.m-note{text-align:center;color:var(--ink-soft);font-size:.92rem;margin-top:34px;font-weight:300}
+
+.gallery{background:var(--cream)}
+.g-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:160px;gap:18px}
+.g-grid figure{position:relative;overflow:hidden;cursor:pointer;background:var(--paper);padding:8px;border:1px solid var(--line);border-radius:24px;box-shadow:var(--soft-sm)}
+.g-grid .gi{width:100%;height:100%;border-radius:16px;background-size:cover;background-position:center;transition:transform .9s var(--e2)}
+.g-grid figure:hover .gi{transform:scale(1.06)}
+.g-grid figure::after{content:"\f0b2";font-family:"Phosphor-Thin";position:absolute;inset:8px;display:flex;align-items:center;justify-content:center;background:rgba(29,27,21,.36);color:#fff;font-size:1.7rem;border-radius:16px;opacity:0;transition:opacity .45s var(--e2)}
+.g-grid figure:hover::after{opacity:1}
+.g1{grid-column:span 5;grid-row:span 3}.g2{grid-column:span 7;grid-row:span 2}.g3{grid-column:span 4;grid-row:span 2}.g4{grid-column:span 3;grid-row:span 1}.g5{grid-column:span 7;grid-row:span 2}
+
+.visit{background:var(--cream-2)}
+.visit-grid{display:grid;grid-template-columns:1fr 1.06fr;gap:64px;align-items:center}
+.hours-pill{display:inline-flex;align-items:center;gap:10px;background:var(--sage-soft);color:var(--sage-d);padding:9px 18px;border-radius:999px;font-size:.9rem;font-weight:700;margin-top:8px}
+.hours-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--sage-d);box-shadow:0 0 0 4px rgba(125,139,104,.25)}
+.info{margin-top:14px}
+.info-row{display:flex;gap:18px;padding:20px 0;border-top:1px solid var(--line)}.info-row:last-child{border-bottom:1px solid var(--line)}
+.info-row i{font-size:1.35rem;color:var(--sage-d);flex:none;margin-top:4px}
+.info-row .t{font-family:var(--fs);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+.info-row .v{font-size:1.04rem;font-weight:400}
+.visit-map{height:520px}.visit-map .frame{height:100%}.visit-map iframe{filter:grayscale(.12) contrast(.97)}
+
+footer{background:var(--black);color:#f0e9da;padding:80px 0 30px}
+.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(240,233,218,.12)}
+.foot-brand .mark{width:50px;height:50px;border-radius:50%;background:var(--sage-d);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fa-d);font-weight:700;font-size:1.1rem;margin-bottom:16px}
+.foot-brand .nm{font-family:var(--fd);letter-spacing:.16em;font-size:1.3rem;direction:ltr;display:block;margin-bottom:10px}
+.foot-brand p{opacity:.62;font-weight:300;max-width:300px;font-size:.96rem}
+.foot-soc{display:flex;gap:12px;margin-top:20px}
+.foot-soc a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(240,233,218,.2);display:flex;align-items:center;justify-content:center;font-size:1.2rem;transition:all .5s var(--e2)}
+.foot-soc a:hover{background:var(--sage-d);border-color:var(--sage-d);transform:translateY(-3px)}
+.foot-col h4{font-family:var(--fa-d);font-weight:600;font-size:1.08rem;margin-bottom:18px;color:var(--sage-l)}
+.foot-col a,.foot-col p{display:block;opacity:.62;font-weight:300;font-size:.95rem;margin-bottom:11px;transition:all .3s}
+.foot-col a:hover{opacity:1;color:var(--sage-l)}
+.foot-bot{text-align:center;padding-top:28px;opacity:.5;font-size:.83rem;font-weight:300}
+
+#lb{position:fixed;inset:0;z-index:200;background:rgba(22,20,14,.95);display:none;align-items:center;justify-content:center;padding:30px}
+#lb.open{display:flex}#lb img{max-width:90vw;max-height:88vh;border-radius:14px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+#lb .x{position:absolute;top:26px;left:32px;color:#fff;font-size:2rem;cursor:pointer;background:none;border:none}
+
+@media(max-width:980px){.about-grid,.visit-grid{grid-template-columns:1fr;gap:48px}.about-media .frame{height:440px}.sig-grid{grid-template-columns:1fr;max-width:430px;margin:10px auto 0}.foot-top{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.nav-links,.nav-cta{display:none}.burger{display:block}.sec{padding:84px 0}.hero-in{padding-top:130px}.scroll-c{display:none}.msel{grid-template-columns:1fr}.g-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:12px}.g1,.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 1}.g1{grid-row:span 2}.g2,.g5{grid-column:span 2}.badge{right:auto;left:-6px;padding:14px 20px}.foot-top{grid-template-columns:1fr;gap:30px}.hero-meta div:nth-child(n+3){display:none}}
+@media(max-width:480px){.hero-cta{flex-direction:column;align-items:stretch}.btn{justify-content:space-between}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-pill">
+    <a href="#home" class="brand"><span class="mark">ش</span><span class="bt"><b>SHAGHAB</b><small>شغب · قهوة مختصة</small></span></a>
+    <div class="nav-links">
+      <a href="#about">عن شغب</a>
+      <a href="#signature">الأبرز</a>
+      <a href="#menu">القائمة</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#visit">الموقع</a>
+    </div>
+    <a href="#menu" class="nav-cta"><i class="ph-fill ph-coffee"></i> القائمة</a>
+    <button class="burger" id="burger" onclick="toggleM()" aria-label="القائمة"><span></span><span></span></button>
+  </div>
+</nav>
+
+<div id="mnav">
+  <span class="mlogo">SHAGHAB · شغب</span>
+  <a href="#about">عن شغب</a>
+  <a href="#signature">الأبرز</a>
+  <a href="#menu">القائمة</a>
+  <a href="#gallery">المعرض</a>
+  <a href="#visit">الموقع</a>
+  <a href="#visit" class="cta-m"><i class="ph-fill ph-map-pin"></i> زورونا</a>
+</div>
+
+<header class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow light rv"><i class="ph-fill ph-coffee-bean"></i> قهوة مختصة · تبوك</span>
+    <h1 class="rv d1">شغب</h1>
+    <div class="lock rv d1"><span class="disp">SHAGHAB</span><span class="rule"></span></div>
+    <p class="rv d2">دلالك اليومي. كافيه شغب في حي المصيف بتبوك — قهوة مختصة تُحضَّر بأعلى المعايير في مساحةٍ بسيطة عنوانها الفخامة، تجعل من كل فنجانٍ تجربةً تستحق العودة.</p>
+    <div class="hero-cta rv d3">
+      <a href="#menu" class="btn btn-sage">تصفّح القائمة <span class="ic"><i class="ph-fill ph-coffee"></i></span></a>
+      <a href="#visit" class="btn btn-ghost on-dark">زورونا <span class="ic"><i class="ph ph-arrow-left"></i></span></a>
+    </div>
+  </div>
+  <div class="scroll-c"><span>اكتشف</span><i class="ph ph-arrow-down"></i></div>
+  <div class="hero-meta"><div class="wrap">
+    <div><i class="ph ph-map-pin"></i> حي المصيف · تبوك</div>
+    <div><i class="ph ph-clock"></i> يوميًا من 7 صباحًا</div>
+    <div><i class="ph ph-star-fill"></i> 4.9 · +124 تقييم</div>
+    <div><i class="ph ph-coffee-bean"></i> بن إثيوبي مختص</div>
+  </div></div>
+</header>
+
+<div class="ticker"><div class="tk">
+  <span>Espresso</span><span>قهوة اليوم</span><span>V60 إثيوبي</span><span>Flat White</span><span>تشيز كيك مدريد</span><span>دلالك اليومي</span>
+  <span>Espresso</span><span>قهوة اليوم</span><span>V60 إثيوبي</span><span>Flat White</span><span>تشيز كيك مدريد</span><span>دلالك اليومي</span>
+</div></div>
+
+<section class="sec about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-txt rv">
+      <span class="eyebrow">عن شغب · Our Story</span>
+      <h2 class="title">بساطةٌ <span class="accent">بطعم الفخامة</span></h2>
+      <p style="margin-top:26px">كافيه شغب وجهةٌ مميزة في حي المصيف بتبوك، تجمع بين بساطة التصميم وأناقة التفاصيل — رخامٌ طبيعي، أخضرُ هادئ، وخشبٌ دافئ. مساحةٌ صُمّمت لتمنحك السكون والراحة لتعمل أو تلتقي أو تستمتع بفنجانٍ صادق.</p>
+      <p class="pull">"المكان بسيط لكن كبيرٌ في فخامته — كافيه يفوز."</p>
+      <p>نهتم بالقهوة المختصة في كل تفاصيلها — بنٌ إثيوبي منتقى، تحضيرٌ دقيق على آلة La Marzocco، وحلوياتٌ بطعمٍ خرافي. لهذا حاز شغب على ثقة زوّاره بتقييمٍ يقترب من الكمال.</p>
+      <a href="#menu" class="btn btn-dark" style="margin-top:14px">اكتشف القائمة <span class="ic"><i class="ph ph-arrow-left"></i></span></a>
+    </div>
+    <div class="about-media rv d2">
+      <div class="frame"><img src="img/board.jpg" alt="إسبرسو شغب"></div>
+      <span class="tagchip">دلالك اليومي</span>
+      <div class="badge"><b class="disp">4.9</b><span>★ تقييم الزوّار</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sig" id="signature">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow light">الأبرز · Most Loved</span>
+      <h2 class="title" style="color:#f3eee2">نجوم <span class="accent" style="color:var(--sage-l)">شغب</span></h2>
+      <p class="lead">ما يوصي به زوّارنا في كل زيارة.</p>
+    </div>
+    <div class="sig-grid">
+      <article class="sig-card rv d1"><div class="ph"><div class="gi" style="background-image:url(img/espresso.jpg)"></div></div><div class="bd"><div class="star">★ Signature</div><h3>الإسبرسو</h3><div class="ename">Espresso</div><p>على آلة La Marzocco وبنٍ منتقى — إسبرسو وصفه زوّارنا بأنه "شيءٌ خيالي".</p></div></article>
+      <article class="sig-card rv d2"><div class="ph"><div class="gi" style="background-image:url(img/v60.jpg)"></div></div><div class="bd"><div class="star">★ Brewed</div><h3>V60 إثيوبي</h3><div class="ename">Ethiopian V60</div><p>قهوةٌ مقطّرة من البن الإثيوبي المختص، حارة أو باردة، بنكهةٍ نظيفة وعميقة.</p></div></article>
+      <article class="sig-card rv d3"><div class="ph"><div class="gi" style="background-image:url(img/dessert.jpg)"></div></div><div class="bd"><div class="star">★ Sweets</div><h3>تشيز كيك مدريد والحلا</h3><div class="ename">Madrid Cheesecake</div><p>تشيز كيك مدريد ودولتشي بيكان وكيك التوت — حلوياتٌ بطعمٍ خرافي تكمّل فنجانك.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">القائمة · The Menu</span>
+      <h2 class="title">مختاراتٌ من <span class="accent">قائمتنا</span></h2>
+      <p class="lead">تشكيلةٌ من أبرز ما نقدّمه — والقائمة الكاملة بانتظارك في الكافيه.</p>
+    </div>
+    <div class="msel">
+      <div class="mcol rv d1"><div class="mcol-core">
+        <h3><i class="ph-fill ph-coffee"></i> القهوة</h3><div class="ename">Coffee</div>
+        <ul>
+          <li><i class="ph-fill ph-diamond"></i> إسبرسو <span class="e">Espresso</span></li>
+          <li><i class="ph-fill ph-diamond"></i> قهوة اليوم <span class="e">Coffee of the Day</span></li>
+          <li><i class="ph-fill ph-diamond"></i> V60 إثيوبي (حار/بارد) <span class="e">Ethiopian V60</span></li>
+          <li><i class="ph-fill ph-diamond"></i> فلات وايت <span class="e">Flat White</span></li>
+          <li><i class="ph-fill ph-diamond"></i> كورتادو <span class="e">Cortado</span></li>
+          <li><i class="ph-fill ph-diamond"></i> آيس لاتيه <span class="e">Iced Latte</span></li>
+        </ul>
+      </div></div>
+      <div class="mcol rv d2"><div class="mcol-core">
+        <h3><i class="ph-fill ph-cake"></i> الحلويات</h3><div class="ename">Sweets</div>
+        <ul>
+          <li><i class="ph-fill ph-diamond"></i> تشيز كيك مدريد <span class="e">Madrid Cheesecake</span></li>
+          <li><i class="ph-fill ph-diamond"></i> دولتشي بيكان <span class="e">Dolce Pecan</span></li>
+          <li><i class="ph-fill ph-diamond"></i> كيك التوت <span class="e">Berry Cake</span></li>
+          <li><i class="ph-fill ph-diamond"></i> تشكيلة الحلا اليومية <span class="e">Daily Selection</span></li>
+        </ul>
+      </div></div>
+    </div>
+    <p class="m-note">قائمةٌ مختارة من أصنافنا — تتوفّر الأسعار والقائمة الكاملة عند الزيارة.</p>
+  </div>
+</section>
+
+<section class="sec gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">المعرض · The Space</span>
+      <h2 class="title">أجواء <span class="accent">شغب</span></h2>
+    </div>
+    <div class="g-grid">
+      <figure class="g1 rv"><div class="gi" style="background-image:url(img/hero.jpg)"></div></figure>
+      <figure class="g2 rv d1"><div class="gi" style="background-image:url(img/dessert.jpg)"></div></figure>
+      <figure class="g3 rv d2"><div class="gi" style="background-image:url(img/espresso.jpg)"></div></figure>
+      <figure class="g4 rv d1"><div class="gi" style="background-image:url(img/board.jpg)"></div></figure>
+      <figure class="g5 rv d2"><div class="gi" style="background-image:url(img/v60.jpg)"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="rv">
+      <span class="eyebrow">الموقع · Visit Us</span>
+      <h2 class="title">زورونا في <span class="accent">تبوك</span></h2>
+      <div class="hours-pill"><span class="dot"></span> مفتوح يوميًا من 7 صباحًا</div>
+      <div class="info">
+        <div class="info-row"><i class="ph ph-map-pin"></i><div><div class="t">العنوان</div><div class="v">شارع عبدالله بن عباس، حي المصيف، تبوك 47321</div></div></div>
+        <div class="info-row"><i class="ph ph-clock"></i><div><div class="t">ساعات العمل</div><div class="v">السبت–الخميس <span class="en">7 AM – 1 AM</span> · الجمعة <span class="en">1 PM – 2 AM</span></div></div></div>
+        <div class="info-row"><i class="ph ph-phone"></i><div><div class="t">الهاتف</div><div class="v"><a href="tel:+966533611658" class="en">053 361 1658</a></div></div></div>
+        <div class="info-row"><i class="ph ph-map-trifold"></i><div><div class="t">Plus Code</div><div class="v en">CGPG+WG Tabuk</div></div></div>
+      </div>
+      <a href="https://maps.google.com/?q=كافيه+شغب+Tabuk" target="_blank" rel="noopener" class="btn btn-sage" style="margin-top:26px">الاتجاهات على الخريطة <span class="ic"><i class="ph ph-navigation-arrow"></i></span></a>
+    </div>
+    <div class="visit-map rv d2">
+      <div class="frame"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=28.437374,36.5263692&z=16&output=embed" title="موقع شغب"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="mark">ش</div>
+        <span class="nm">SHAGHAB · شغب</span>
+        <p>قهوة مختصة بأعلى المعايير وأجواء راقية هادئة — دلالك اليومي في حي المصيف، تبوك.</p>
+        <div class="foot-soc">
+          <a href="tel:+966533611658" aria-label="Phone"><i class="ph ph-phone"></i></a>
+          <a href="https://maps.google.com/?q=كافيه+شغب+Tabuk" target="_blank" rel="noopener" aria-label="Map"><i class="ph ph-map-pin"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>روابط</h4>
+        <a href="#about">عن شغب</a>
+        <a href="#signature">الأبرز</a>
+        <a href="#menu">القائمة</a>
+        <a href="#gallery">المعرض</a>
+      </div>
+      <div class="foot-col">
+        <h4>تواصل</h4>
+        <p class="en" style="direction:ltr">053 361 1658</p>
+        <p>حي المصيف، تبوك 47321</p>
+        <p>يوميًا من 7 صباحًا</p>
+      </div>
+    </div>
+    <div class="foot-bot">© 2026 كافيه شغب · <span class="en">SHAGHAB Specialty Coffee · Tabuk</span></div>
+  </div>
+</footer>
+
+<div id="lb"><button class="x" onclick="closeLB()">&times;</button><img src="" alt=""></div>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
+const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+function toggleM(){const o=mnav.classList.toggle('open');burger.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+function closeM(){mnav.classList.remove('open');burger.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('#mnav a').forEach(a=>a.addEventListener('click',closeM));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){const t=document.querySelector(id);if(t){e.preventDefault();closeM();scrollTo({top:t.getBoundingClientRect().top+scrollY-80,behavior:'smooth'})}}})});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('.g-grid .gi').forEach(gi=>gi.addEventListener('click',()=>{lbi.src=gi.style.backgroundImage.slice(5,-2);lb.classList.add('open');document.body.style.overflow='hidden'}));
+function closeLB(){lb.classList.remove('open');document.body.style.overflow=''}
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeLB();closeM()}});
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver((ent)=>ent.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:0,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(el=>io.observe(el));
+  const safety=()=>document.querySelectorAll('.rv:not(.in)').forEach(e=>{if(e.getBoundingClientRect().top<innerHeight+200)e.classList.add('in')});
+  addEventListener('scroll',safety,{passive:true});
+  addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('.rv:not(.in)').forEach(e=>e.classList.add('in')),1800));
+}else{els.forEach(el=>el.classList.add('in'));}
+</script>
+</body>
+</html>
